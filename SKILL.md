@@ -134,7 +134,8 @@ For formats without timestamps, timing is calculated as:
 `duration = (charCount / CHARS_PER_UNIT) × SECS_PER_UNIT`
 
 Default rate: 153 chars = 11 seconds (derived from avg chars/line of
-the user's specific text file — measure with `wc` or a char counter).
+the user's specific text file — measure with a char counter or the
+info bar's "avg c/line" display after loading the transcript).
 
 ---
 
